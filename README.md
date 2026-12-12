@@ -1,11 +1,20 @@
 ### Hi there 👋
+I'm Cristhian Ferreira Talacimon
 
-My name is Cristhian Ferreira Talacimon. I have a bachelor's degree in physics and am currently a master's student in nuclear physics, both from the [University of São Paulo (USP)](https://www5.usp.br/).
+I hold a Bachelor's degree in Physics and a Master's degree in Nuclear Physics Applied to Medicine, both from the University of São Paulo (USP), Brazil, working mainly in the fields of radiotherapy and radiation dosimetry.[University of São Paulo (USP)](https://www5.usp.br/). 
+In the corporate world, I have experience in Customer and CRM analytics, using data to understand customer behavior and support business decisions. My main areas of work are:
+
+- Customer segmentation
+- Propensity analysis
+- Customer Lifetime Value (CLTV) estimation
+- Campaign and promotion performance analysis
+
+My background in Physics gave me a solid foundation in analytical thinking, mathematical modeling and the scientific method, which I bring to business problems.
 
 ![University of São Paulo(USP)](https://github.com/ctalacimon/ctalacimon/blob/main/usp.jpg)
 
-My interests and skills include natural sciences and data analysis. I am an enthusiast of Machine Learning and Economics.
-
+**Interests:** Natural Sciences, Data Science
+**Tools & Skills:** Python, Machine Learning, SQL, Power BI, MATLAB
 
 ## In media: 
 
