@@ -9,12 +9,16 @@ In the corporate world, I have experience in Customer and CRM analytics, using d
 - Customer Lifetime Value (CLTV) estimation
 - Campaign and promotion performance analysis
 
+
 My background in Physics gave me a solid foundation in analytical thinking, mathematical modeling and the scientific method, which I bring to business problems.
+
+**Interests:** Natural Sciences, Data Science.
+
+**Tools & Skills:** Python, Machine Learning, SQL, Power BI, MATLAB
 
 ![University of São Paulo(USP)](https://github.com/ctalacimon/ctalacimon/blob/main/usp.jpg)
 
-**Interests:** Natural Sciences, Data Science
-**Tools & Skills:** Python, Machine Learning, SQL, Power BI, MATLAB
+
 
 ## In media: 
 
